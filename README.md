@@ -1,4 +1,7 @@
-# Karma Fire Protection LLP — ZIP Reference Website & Admin Portal
+<p align="center"><img src="assets/logos/logo-dark.webp" width="112" alt="Karma Fire Protection LLP · Website & Admin logo"></p>
+<h1 align="center">Karma Fire Protection LLP · Website & Admin</h1>
+<p align="center"><strong>Responsive website · Supabase CMS · Role-aware administration</strong></p>
+<p align="center"><a href="https://github.com/ns-matrix/karma-fire-protection0">Source</a> · <a href="https://github.com/ns-matrix/karma-fire-protection0/issues">Issues</a> · <a href="https://github.com/ns-matrix/karma-fire-protection0/actions">Actions</a></p>
 
 The active website and admin portal have been rebuilt from the supplied ZIP design references. The public and admin layouts use the desktop design as the responsive base and the supplied mobile layouts as the mobile navigation and compact-layout reference. Existing media files under `assets/` are reused locally.
 
